@@ -46,7 +46,7 @@ src/
 ## Related
 
 - [`epixodic`](https://github.com/CourtHive/epixodic) — interactive point-by-point scoring (sister Svelte 5 app)
-- [`tods-competition-factory`](https://github.com/CourtHive/tods-competition-factory) — scoring + matchUp format authority
+- [`competition-factory`](https://github.com/CourtHive/competition-factory) — scoring + matchUp format authority
 - [Score relay reference](../Mentat/planning/RELAY_SERVER_REFERENCE.md) — relay event schema and deployment
 
 ## Ecosystem standards

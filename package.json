@@ -1,6 +1,6 @@
 {
   "name": "courthive-arena",
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.27.0",
   "version": "0.3.9",
   "private": true,
   "type": "module",
@@ -30,29 +30,29 @@
     "*": "prettier --ignore-unknown --write"
   },
   "dependencies": {
-    "courthive-components": "7.24.1",
+    "courthive-components": "8.0.0",
     "socket.io-client": "^4.8.3"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "@tsconfig/svelte": "^5.0.4",
-    "@typescript-eslint/eslint-plugin": "8.73.0",
-    "@typescript-eslint/parser": "8.73.0",
-    "@vitest/coverage-v8": "5.1.1",
-    "@vitest/ui": "5.1.1",
-    "cz-git": "1.14.0",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "5.1.2",
+    "cz-git": "1.14.1",
     "eslint": "^10.2.1",
-    "eslint-plugin-sonarjs": "4.2.2",
+    "eslint-plugin-sonarjs": "4.2.3",
     "husky": "9.1.7",
-    "lint-staged": "17.6.1",
+    "lint-staged": "17.7.0",
     "prettier": "^3.8.3",
     "prettier-plugin-svelte": "^4.0.0",
     "svelte": "^5.0.0",
     "svelte-check": "^4.2.1",
     "typescript": "^6.0.3",
     "vite": "^8.0.13",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }

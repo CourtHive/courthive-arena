@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.10](https://github.com/CourtHive/courthive-arena/compare/v0.3.9...v0.3.10) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** move to courthive-components 8.0.0 ([#121](https://github.com/CourtHive/courthive-arena/issues/121)) ([2d9f3c9](https://github.com/CourtHive/courthive-arena/commit/2d9f3c99ee25cac9cedde2f3f12ec09ae75f1553))
+
+
+### Documentation
+
+* name the factory competition-factory ([#119](https://github.com/CourtHive/courthive-arena/issues/119)) ([82d5d79](https://github.com/CourtHive/courthive-arena/commit/82d5d79d2e43f593aabb28df49763ec77e7f62ce))
+
 ## [0.3.9](https://github.com/CourtHive/courthive-arena/compare/v0.3.8...v0.3.9) (2026-11-28)
 
 

@@ -192,8 +192,8 @@ importers:
   .:
     dependencies:
       courthive-components:
-        specifier: 8.0.0
-        version: 8.0.0(@tiptap/pm@3.35.2)(competition-factory@8.0.0)
+        specifier: 8.1.0
+        version: 8.1.0(@tiptap/pm@3.35.2)(competition-factory@8.0.0)
       socket.io-client:
         specifier: ^4.8.3
         version: 4.8.4
@@ -1004,8 +1004,8 @@ packages:
       typescript:
         optional: true
 
-  courthive-components@8.0.0:
-    resolution: {integrity: sha512-aj3qxX6nxU3ofcaGqJ3DOpSucCM4DWrPM0uQlMrmOXMOO/SABS+GeXwQi6zPOJJraDmOKYCI3oqryVrEvveO0A==}
+  courthive-components@8.1.0:
+    resolution: {integrity: sha512-cs9tJhpQGgNHsNkyFPK29S2X8Ba98L50WDNjCjloG9Tf8jNqpFA4khax4rVlNgJBPNw9bMmPkZaveRKOY6e1+Q==}
     engines: {node: '>=24'}
     peerDependencies:
       competition-factory: ^8.0.0
@@ -2742,7 +2742,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  courthive-components@8.0.0(@tiptap/pm@3.35.2)(competition-factory@8.0.0):
+  courthive-components@8.1.0(@tiptap/pm@3.35.2)(competition-factory@8.0.0):
     dependencies:
       '@tiptap/core': 3.35.2(@tiptap/pm@3.35.2)
       '@tiptap/extension-color': 3.35.2(@tiptap/extension-text-style@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2)))

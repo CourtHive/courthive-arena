@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.12](https://github.com/CourtHive/courthive-arena/compare/v0.3.11...v0.3.12) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update courthive-components to 8.3.0 ([#131](https://github.com/CourtHive/courthive-arena/issues/131)) ([d947b21](https://github.com/CourtHive/courthive-arena/commit/d947b2154d591e576fd490a31c57b98de00e2120))
+* **deps:** update courthive-components to 8.4.0 ([#134](https://github.com/CourtHive/courthive-arena/issues/134)) ([2ce512b](https://github.com/CourtHive/courthive-arena/commit/2ce512bfbc1f37635dc180ba13388d09dfe67812))
+
+
+### Documentation
+
+* **readme:** point agents and integrators to the factory skills ([#130](https://github.com/CourtHive/courthive-arena/issues/130)) ([1868ee3](https://github.com/CourtHive/courthive-arena/commit/1868ee311a4ec3f040fdfdae992513fc766d127f))
+
 ## [0.3.11](https://github.com/CourtHive/courthive-arena/compare/v0.3.10...v0.3.11) (2026-12-11)
 
 

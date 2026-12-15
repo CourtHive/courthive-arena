@@ -1,6 +1,6 @@
 {
   "name": "courthive-arena",
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.29.0",
   "version": "0.3.11",
   "private": true,
   "type": "module",
@@ -30,7 +30,7 @@
     "*": "prettier --ignore-unknown --write"
   },
   "dependencies": {
-    "courthive-components": "8.1.0",
+    "courthive-components": "8.4.0",
     "socket.io-client": "^4.8.3"
   },
   "devDependencies": {

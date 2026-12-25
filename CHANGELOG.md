@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.15](https://github.com/CourtHive/courthive-arena/compare/v0.3.14...v0.3.15) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update courthive-components to 8.6.0 ([#149](https://github.com/CourtHive/courthive-arena/issues/149)) ([6c40bef](https://github.com/CourtHive/courthive-arena/commit/6c40befe6f87e409804c2c6bc0e1991a93278011))
+* **deps:** update courthive-components to 8.6.1 ([#150](https://github.com/CourtHive/courthive-arena/issues/150)) ([a292f83](https://github.com/CourtHive/courthive-arena/commit/a292f8361aeff4ab0694938ce49994904d52a8ea))
+
 ## [0.3.14](https://github.com/CourtHive/courthive-arena/compare/v0.3.13...v0.3.14) (2026-12-20)
 
 
